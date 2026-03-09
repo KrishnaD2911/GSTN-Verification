@@ -145,6 +145,3 @@ Contributions are welcome.
 3. Make changes
 4. Submit a pull request
 
-## License
-
-MIT License
