@@ -144,4 +144,7 @@ Contributions are welcome.
 2. Create a new branch
 3. Make changes
 4. Submit a pull request
+<<<<<<< HEAD
 
+=======
+>>>>>>> 6a8d5dfd4f876573c5b8d52073bbccd768f0b418
